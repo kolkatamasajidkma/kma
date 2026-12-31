@@ -261,6 +261,7 @@ details.join>summary{list-style:none;display:block;text-align:center;font-weight
 details.join>summary::-webkit-details-marker{display:none}
 details.join[open]>summary{margin-bottom:4px}
 </style>
+<link rel="stylesheet" href="redesign.css">
 <script data-goatcounter="https://kolkatamasajid.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -1637,5 +1638,6 @@ load().then(()=>{$("contrib").hidden=false;
  .catch(()=>{if(!DATA)$("view").innerHTML='<p class="note">Couldn\'t load timings. Check your connection and refresh.</p>'});
 </script>
 <script>if("serviceWorker" in navigator)window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})});</script>
+<script src="redesign.js"></script>
 </body>
 </html>
